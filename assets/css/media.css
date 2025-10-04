@@ -1,0 +1,658 @@
+/* ================================== */
+/* ========== 250px to 575.99px  */
+/* ================================== */
+@media (min-width: 250px) and (max-width: 575.99px) {
+  .navbar-brand img {
+    height: 40px;
+  }
+  .menu-icon {
+    width: 25px;
+  }
+  .navbar {
+    height: 50px;
+  }
+  .custom-collapse a.viewon_button{
+    display: none;
+  }
+  .nav-item .nav-link {
+    margin-right: 0px;
+    font-size: 12px;
+    padding-left: 20px;
+  }
+  .custom-collapse {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease, opacity 0.5s ease;
+    opacity: 0;
+    background: #061029;
+    border-radius: 16px;
+  }
+  .navbar-nav .nav-link:hover,
+  .navbar-nav .nav-link.active {
+    background: linear-gradient(
+      176.67deg,
+      rgba(105, 65, 210, 0.21) 7.28%,
+      rgba(3, 10, 29, 0.24) 54.64%,
+      rgba(105, 65, 210, 0.02) 80.97%
+    );
+    border: 1px solid transparent; /* 0.5px না, 1px ব্যবহার করুন */
+    border-image-source: linear-gradient(
+      199.11deg,
+      rgba(149, 131, 198, 0.64) 14.38%,
+      rgba(149, 131, 198, 0) 73.3%
+    );
+    border-image-slice: 1;
+    color: #fff;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+  }
+
+  #matters_area .mettars_image .matters_card {
+    padding: 8px 10px;
+  }
+  .container-fluid {
+    padding-right: auto !important;
+    padding-left: auto !important;
+  }
+  #hero_section_area .hero_content {
+    padding: 41px 0 0 0 !important;
+    text-align: center;
+  }
+  .viewon_button.grow-right {
+    transform-origin: center;
+  }
+  #hero_section_area .hero_img {
+    display: none;
+  }
+  #hero_section_area .hero_content {
+    padding: 50px 0 0 0;
+  }
+  .container,
+  .container-fluid,
+  .container-lg,
+  .container-md,
+  .container-sm,
+  .container-xl,
+  .container-xxl {
+    width: 100%;
+    padding-right: var(--bs-gutter-x, 0.75rem);
+    padding-left: var(--bs-gutter-x, 0.75rem);
+    margin-right: auto;
+    margin-left: auto;
+  }
+  .milestones_card {
+    margin: 0px;
+    padding: 20px;
+    margin-bottom: 26px;
+  }
+  .milestones_card a {
+    display: none;
+  }
+  .milestones_img {
+    margin-top: -20px;
+  }
+  .innovate_img {
+    margin-top: 30px;
+  }
+  #hero_section_area .hero_content h1 {
+    font-size: 21px;
+    text-align: center;
+  }
+  #hero_section_area .hero_content p {
+    font-size: 10px;
+    line-height: 20px;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  #school_sponsar {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    background-color: var(--dark_color);
+  }
+  .viewon_button {
+    height: unset !important;
+    padding: 9.5px 28px;
+    font-size: 10px;
+    line-height: unset !important;
+    margin: 0 auto;
+  }
+  #hero_section_area .hero_content p br {
+    display: none;
+  }
+  .slick-slide img {
+    width: 50px;
+  }
+  #school_sponsar p {
+    font-size: 10px;
+    margin-top: 8px;
+    margin-left: 0px;
+  }
+  #matters_area .mettar_title h3 {
+    font-size: 21px;
+    line-height: 20px;
+    text-align: center;
+  }
+  #matters_area {
+    padding-top: 0px;
+  }
+  #matters_area .mettar_title p {
+    font-size: 10px;
+    line-height: 20px;
+    text-align: center;
+    width: 100%;
+  }
+  #matters_area .mettars_image .matters_card h4 {
+    font-size: 7px;
+    line-height: 20px;
+  }
+  #matters_area .mettars_image .matters_card p {
+    font-size: 6px;
+  }
+  #matters_area .mettars_image .matters_card {
+    padding: 8px 15px;
+  }
+  #matters_area .mettars_image .matters_logo_over {
+    display: none;
+  }
+ .mobile_none{
+    display: none;
+ }
+  #matters_area .mettars_image {
+    margin-bottom: 0px !important;
+  }
+  .matters_right_card {
+    margin-top: 32px !important;
+  }
+  .matters_right_card .matters_card2 h4 {
+    font-size: 15px;
+  }
+  .matters_right_card .matters_card2 p {
+    font-size: 10px;
+    line-height: 20px;
+  }
+  #mission_vision_section h3 {
+    font-size: 15px;
+    margin-bottom: 26px;
+    line-height: 20px;
+    text-align: center;
+  }
+  #mission_vision_section {
+    padding-top: 53px;
+  }
+  .mettar_title {
+    text-align: center;
+  }
+  #mission_vision_section .vision_card p {
+    font-size: 10px;
+    text-align: center;
+    line-height: 20px;
+  }
+  #mission_vision_section .mission_box p {
+    font-size: 9px;
+    margin-top: 8px;
+    margin-bottom: 0px;
+  }
+  .matters_card2 {
+    padding: 12px 8px 20px 20px;
+  }
+  .milestones_text h3 {
+    font-size: 15px;
+    line-height: 20px;
+  }
+  .milestones_text p {
+    font-size: 10px;
+    line-height: 20px;
+    margin-bottom: 0px;
+  }
+  #innovate_area {
+    padding: 50px 0px;
+  }
+  .innovate_title h3 {
+    font-size: 21px;
+    margin-bottom: 40px;
+    margin-top: 0px;
+    padding-top: 0;
+    line-height: 20px;
+    text-align: center;
+  }
+  .innovate_text p {
+    font-size: 10px;
+    margin-bottom: 5px;
+    line-height: 20px;
+    text-align: center;
+  }
+  .innovate_text a {
+    display: none;
+  }
+  .future_title h3 {
+    font-size: 21px;
+    padding-top: 25px;
+    line-height: 20px;
+    margin-bottom: 0px;
+  }
+  .future_title h3 br {
+    display: none;
+  }
+  #future_area {
+    padding: 10px 0px;
+  }
+  .future_text p {
+    font-size: 10px;
+    padding-top: 30px;
+    padding-bottom: 40px;
+    width: 100%;
+    line-height: 20px;
+  }
+  .need_know_title h3 {
+    font-size: 21px;
+    line-height: 20px;
+    margin-bottom: 23px;
+  }
+  .need_know_title h3 br {
+    display: none;
+  }
+  #need_know_area {
+    padding-top: 40px;
+  }
+  .need_know_title p {
+    font-size: 10px;
+    line-height: 20px;
+  }
+  .accordion-item:first-of-type .accordion-button {
+    font-size: 10px;
+    padding: 10px;
+  }
+  .accordion-body {
+    font-size: 10px;
+    line-height: 20px;
+  }
+  .accordion-button {
+    font-size: 10px;
+    padding: 10px;
+    margin-bottom: 13px;
+  }
+  .need_know_faq {
+    margin-top: 40px;
+  }
+  .contact_title h3 {
+    font-size: 21px;
+    line-height: 25px;
+  }
+  .contact_title h3 br {
+    display: none;
+  }
+  .contact_title h3 br {
+    display: none;
+  }
+  .contact_title {
+    padding: 35px 0;
+  }
+  #contact_area .contact_box img {
+    width: 20px;
+    margin-top: 5px;
+  }
+  #contact_area .contact_box {
+    padding: 10px;
+  }
+  #contact_area .contact_box h3 {
+    font-size: 10px;
+    line-height: 15px;
+    margin-top: 5px;
+  }
+  #contact_area .contact_box p {
+    font-size: 8px;
+    margin-bottom: 0px;
+  }
+  #contact_area .contact_box p a {
+    font-size: 8px;
+  }
+  #contact_area .col-4 {
+    padding-right: 5px;
+    padding-left: 5px;
+  }
+  #contact_area {
+    background-color: var(--dark_color);
+    padding-bottom: 88px;
+  }
+  #footer_area .footer_link ul li {
+    margin-bottom: 0px;
+  }
+  #footer_area {
+    padding-bottom: 50px;
+  }
+  #footer_area .footer_link h4 {
+    font-size: 11px;
+  }
+  #footer_area .footer_link ul li a {
+    font-size: 11px;
+  }
+  .footer_logo a img {
+    width: 20px;
+  }
+}
+
+/* ================================== */
+/* ========== 576px to 767.99px  */
+/* ================================== */
+@media (min-width: 576px) and (max-width: 767.99px) {
+  .nav-item .nav-link {
+    margin-right: 30px;
+  }
+  #matters_area .mettars_image .matters_card {
+    padding: 8px 10px;
+  }
+  .milestones_card a {
+    display: none;
+  }
+  .custom-collapse a.viewon_button{
+    display: none;
+  }
+.nav-item .nav-link {
+    margin-right: 0px;
+    font-size: 12px;
+    padding-left: 20px;
+  }
+  .custom-collapse {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease, opacity 0.5s ease;
+    opacity: 0;
+    background: #061029;
+    border-radius: 16px;
+  }
+  .navbar-nav .nav-link:hover,
+  .navbar-nav .nav-link.active {
+    background: linear-gradient(
+      176.67deg,
+      rgba(105, 65, 210, 0.21) 7.28%,
+      rgba(3, 10, 29, 0.24) 54.64%,
+      rgba(105, 65, 210, 0.02) 80.97%
+    );
+    border: 1px solid transparent; /* 0.5px না, 1px ব্যবহার করুন */
+    border-image-source: linear-gradient(
+      199.11deg,
+      rgba(149, 131, 198, 0.64) 14.38%,
+      rgba(149, 131, 198, 0) 73.3%
+    );
+    border-image-slice: 1;
+    color: #fff;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+  }
+  .container-fluid {
+    padding-right: auto !important;
+    padding-left: auto !important;
+  }
+  #hero_section_area .hero_content {
+    padding: 50px 0 0 0 !important;
+  }
+  #hero_section_area .hero_img {
+    display: none;
+  }
+  #hero_section_area .hero_content {
+    padding: 50px 0 0 0;
+  }
+  .container,
+  .container-fluid,
+  .container-lg,
+  .container-md,
+  .container-sm,
+  .container-xl,
+  .container-xxl {
+    width: 100%;
+    padding-right: var(--bs-gutter-x, 0.75rem);
+    padding-left: var(--bs-gutter-x, 0.75rem);
+    margin-right: auto;
+    margin-left: auto;
+  }
+  .milestones_card {
+    margin: 10px;
+    padding: 30px;
+  }
+  .milestones_card a {
+    display: none;
+  }
+  .milestones_img {
+    margin-top: 0px;
+  }
+  .innovate_img {
+    margin-top: 30px;
+  }
+  #hero_section_area .hero_content h1 {
+    font-size: 50px;
+  }
+  #hero_section_area .hero_content p {
+    font-size: 16px;
+    line-height: 20px;
+  }
+  .slick-slide img {
+    width: 80px;
+  }
+  #school_sponsar p {
+    font-size: 18px;
+    margin-top: 15px;
+    margin-left: 10px;
+  }
+  #matters_area .mettar_title h3 {
+    font-size: 50px;
+  }
+  #matters_area .mettar_title p {
+    font-size: 16px;
+  }
+  #mission_vision_section .vision_card p {
+    font-size: 16px;
+  }
+  .milestones_text h3 {
+    font-size: 50px;
+    line-height: 44px;
+  }
+  .milestones_text p {
+    font-size: 16px;
+  }
+  .innovate_title h3 {
+    font-size: 50px;
+    margin-bottom: 40px;
+    margin-top: 40px;
+    padding-top: 0;
+  }
+  .innovate_text p {
+    font-size: 16px;
+    margin-bottom: 20px;
+    line-height: 20px;
+  }
+  .future_title h3 {
+    font-size: 50px;
+    padding-top: 40px;
+    line-height: 50px;
+  }
+  .future_title h3 br {
+    display: none;
+  }
+  #future_area {
+    padding: 40px 0px;
+  }
+  .future_text p {
+    font-size: 16px;
+    padding-top: 30px;
+    padding-bottom: 40px;
+    width: 100%;
+  }
+  .need_know_title h3 {
+    font-size: 50px;
+    line-height: 50px;
+  }
+  .need_know_title h3 br {
+    display: none;
+  }
+  #need_know_area {
+    padding-top: 40px;
+  }
+  .need_know_title p {
+    font-size: 16px;
+    line-height: 20px;
+  }
+  .need_know_faq {
+    margin-top: 40px;
+  }
+  .contact_title h3 {
+    font-size: 50px;
+    line-height: 50px;
+  }
+  .contact_title h3 br {
+    display: none;
+  }
+  .contact_title {
+    padding: 50px 0;
+  }
+  #contact_area .contact_box {
+    padding: 10px;
+  }
+  #contact_area .contact_box h3 {
+    font-size: 16px;
+    line-height: 20px;
+  }
+  #contact_area .contact_box p {
+    font-size: 14px;
+  }
+  #contact_area {
+    background-color: var(--dark_color);
+    padding-bottom: 40px;
+  }
+  #footer_area .footer_link ul li {
+    margin-bottom: 5px;
+  }
+  #footer_area {
+    padding-bottom: 50px;
+  }
+}
+
+/* ================================== */
+/* ========== 768px to 991.99px  */
+/* ================================== */
+@media (min-width: 768px) and (max-width: 991.99px) {
+  .nav-item .nav-link {
+    margin-right: 30px;
+  }
+  #matters_area .mettars_image .matters_card {
+    padding: 8px 10px;
+  }
+  .nav-item .nav-link {
+    margin-right: 0px;
+    font-size: 12px;
+    padding-left: 20px;
+  }
+  .custom-collapse {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease, opacity 0.5s ease;
+    opacity: 0;
+    background: #061029;
+    border-radius: 16px;
+  }
+  .navbar-nav .nav-link:hover,
+  .navbar-nav .nav-link.active {
+    background: linear-gradient(
+      176.67deg,
+      rgba(105, 65, 210, 0.21) 7.28%,
+      rgba(3, 10, 29, 0.24) 54.64%,
+      rgba(105, 65, 210, 0.02) 80.97%
+    );
+    border: 1px solid transparent; /* 0.5px না, 1px ব্যবহার করুন */
+    border-image-source: linear-gradient(
+      199.11deg,
+      rgba(149, 131, 198, 0.64) 14.38%,
+      rgba(149, 131, 198, 0) 73.3%
+    );
+    border-image-slice: 1;
+    color: #fff;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+  }
+  .custom-collapse a.viewon_button{
+    display: none;
+  }
+  .container-fluid {
+    padding-right: auto !important;
+    padding-left: auto !important;
+  }
+  #hero_section_area .hero_content {
+    padding: 50px 0 0 0 !important;
+  }
+  #hero_section_area .hero_img {
+    display: none;
+  }
+  #hero_section_area .hero_content {
+    padding: 50px 0 0 0;
+  }
+  .container,
+  .container-fluid,
+  .container-lg,
+  .container-md,
+  .container-sm,
+  .container-xl,
+  .container-xxl {
+    width: 100%;
+    padding-right: var(--bs-gutter-x, 0.75rem);
+    padding-left: var(--bs-gutter-x, 0.75rem);
+    margin-right: auto;
+    margin-left: auto;
+  }
+  .milestones_card {
+    margin: 10px;
+    padding: 30px;
+  }
+  .milestones_card a {
+    display: none;
+  }
+  .milestones_img {
+    margin-top: 0px;
+  }
+  .innovate_img {
+    margin-top: 30px;
+  }
+}
+/* ================================== */
+/* ========== 992px to 1199.99px  */
+/* ================================== */
+@media (min-width: 992px) and (max-width: 1199.99px) {
+  .nav-item .nav-link {
+    margin-right: 30px;
+  }
+  #matters_area .mettars_image .matters_card {
+    padding: 8px 10px;
+  }
+  .container-fluid {
+    padding-right: auto !important;
+    padding-left: auto !important;
+  }
+  #hero_section_area .hero_content {
+    padding: 50px 0 0 0 !important;
+  }
+  #hero_section_area .hero_img {
+    display: none;
+  }
+  #hero_section_area .hero_content {
+    padding: 50px 0 0 0;
+  }
+  .slick-list img {
+    width: 100px;
+  }
+}
+
+/* ================================== */
+/* ========== 1200px to 1399.99px  */
+/* ================================== */
+@media (min-width: 1200px) and (max-width: 1399.99px) {
+  .nav-item .nav-link {
+    margin-right: 40px;
+  }
+  #matters_area .mettars_image .matters_card {
+    padding: 8px 10px;
+  }
+}
+
+/* ================================== */
+/* ========== 1400px to 2000px  */
+/* ================================== */
+@media (min-width: 1400px) and (max-width: 1200px) {
+}
