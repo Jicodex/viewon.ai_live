@@ -43,15 +43,51 @@ $('.slider_main').slick({
 
 // Abouts Us Page Card Scroll / Slide 
 $('.about_us_slider').slick({
-  slidesToShow: 3,       // number of full slides visible
+  slidesToShow: 2,       // Default: large screen
   slidesToScroll: 1,
   autoplay: true,
   autoplaySpeed: 1000,
   arrows: false,
-  centerMode: true,       // enable center mode
+  centerMode: true,       
   centerPadding: '60px',
-  pauseOnHover: false,  // amount of next/prev slide showing
+  pauseOnHover: false,
+
+  responsive: [
+    {
+      breakpoint: 992,   // Tablets / small laptops
+      settings: {
+        slidesToShow: 2,
+        centerMode: true,
+        centerPadding: '40px',
+      }
+    },
+    {
+      breakpoint: 768,   // iPad portrait / big mobiles
+      settings: {
+        slidesToShow: 2,
+        centerMode: true,
+        centerPadding: '10px',
+      }
+    },
+    {
+      breakpoint: 576,   // Mobile phones
+      settings: {
+        slidesToShow: 1,
+        centerMode: true,
+        centerPadding: '10px',
+      }
+    },
+    {
+      breakpoint: 250,   // Very small devices
+      settings: {
+        slidesToShow: 1,
+        centerMode: true,
+        centerPadding: '20px',
+      }
+    }
+  ]
 });
+
 
 // Mobile menu icons / side menu hide/show 
 

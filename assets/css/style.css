@@ -106,17 +106,7 @@ body {
   margin-right: 60px;
   font-family: var(--font_roobert_regular);
 }
-.custom-collapse {
-  max-height: 0;
-  overflow: hidden;
-  transition: max-height 0.5s ease, opacity 0.5s ease;
-  opacity: 0;
-}
 
-.custom-collapse.show {
-  max-height: 500px; /* Estimated height of menu */
-  opacity: 1;
-}
 .menu-icon {
 	width: 30px;
 }
@@ -823,6 +813,7 @@ z-index: 1;
 	margin-bottom: 80px;
 	padding-top: 80px;
 	text-align: start;
+	text-align: center;
 }
 .innovate_title p{
 font-family: var(--font_roobert_regular);
@@ -888,7 +879,9 @@ padding-bottom: 32px;
 #whats_viewonai{
   padding-top: 130px;
 }
-
+.about_items_down_link{
+  display: none;
+}
 .whats_viewonai_title h3{
 font-family: var(--font_roobert_regular);
 font-weight: 650;

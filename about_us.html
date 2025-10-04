@@ -8,6 +8,8 @@
     <link rel="stylesheet" href="assets/css/slick.css" />
     <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
     <link rel="stylesheet" href="assets/css/style.css" />
+    <!-- ===== Responsive Css Link  -->
+    <link rel="stylesheet" href="assets/css/media.css" />
   </head>
   <body>
     <style>
@@ -23,21 +25,19 @@
     <nav class="navbar navbar-expand-lg">
       <div class="container-fluid">
         <a class="navbar-brand" href="#">
-          <!-- ===== Logo Here  -->
           <img src="assets/img/logo.png" alt="viewOn.ai" />
         </a>
+
+        <!-- Toggler Button with PNG -->
         <button
           class="navbar-toggler"
           type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#navbarSupportedContent"
-          aria-controls="navbarSupportedContent"
-          aria-expanded="false"
           aria-label="Toggle navigation"
         >
-          <span class="navbar-toggler-icon"></span>
+          <img src="assets/img/menu.png" alt="menu" class="menu-icon" />
         </button>
-        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+        <div class="navbar-collapse custom-collapse">
           <ul class="navbar-nav m-auto mb-2 mb-lg-0">
             <li class="nav-item">
               <a class="nav-link" href="index.html">Home</a>
@@ -55,12 +55,11 @@
               <a class="nav-link" href="future.html">Levels</a>
             </li>
           </ul>
-          <form class="d-flex ">
-            <a href="#" class="viewon_button grow-left"> Register Here </a>
-          </form>
+          <a href="#" class="viewon_button grow-left">Register Here</a>
         </div>
       </div>
     </nav>
+
     <!-- ========== Navbar End Here ==========  -->
     <!-- ========== Hero Section Start Here ==========  -->
     <section id="hero_section_area" class="course_hero innovate_hero">
@@ -96,7 +95,7 @@
         <div class="row">
           <div class="col-lg-7">
             <div class="hero_content">
-              <h1>Be the Spark! <br />Be the Star!.</h1>
+              <h1>A Global Program By View <br>On Al To Empower <br>Future Innovators.</h1>
               <p>
                 This is for the ones with big ideas, bold energy, and the drive
                 to lead. <br />for those who want to grow, create change, and
@@ -272,7 +271,7 @@
     </section>
     <!-- ========== FAQ Section End Here ==========  -->
     <!-- ========== Future Innovators Section Start Here ==========  -->
-     <section id="future_innovators_area">
+     <section id="future_innovators_area" class="about_us_future_innovators_area">
         <div class="container-fluid">
             <div class="row">
                 <div class="future_innovatores_title">
@@ -300,7 +299,7 @@
                 </div>
               </div>
             </div>
-            <a href="#" class="viewon_button grow-right">Become a Star Today!</a>
+            <a href="#" class="viewon_button grow-right about_image_down_link">Become a Star Today!</a>
           </div>
           <div class="col-lg-6">
             <div class="matters_right_card">
@@ -333,6 +332,7 @@
                 <img src="assets/img/matters/card_bg.png" alt="" class="matters_card_bg_img">
               </div>
             </div>
+            <a href="#" class="viewon_button grow-right about_items_down_link">Become a Star Today!</a>
           </div>
         </div>
         </div>
@@ -341,10 +341,10 @@
 
 
     <!-- ========== Footer Section Start Here ==========  -->
-    <footer id="footer_area">
+   <footer id="footer_area">
       <div class="container">
         <div class="row">
-          <div class="col-4">
+          <div class="col-4 col-lg-4">
             <div class="footer_logo text-center">
               <img class="w-50" src="assets/img/logo.png" alt="logo" />
               <div class="d-flex justify-content-center gap-2 mt-2">
@@ -360,7 +360,7 @@
               </div>
             </div>
           </div>
-          <div class="col-2">
+          <div class="col-3 col-lg-2">
             <div class="footer_link">
               <h4>Get More</h4>
               <ul>
@@ -376,7 +376,7 @@
               </ul>
             </div>
           </div>
-          <div class="col-4">
+          <div class="col-5 col-lg-4">
             <div class="footer_link">
               <h4>Email</h4>
               <ul>

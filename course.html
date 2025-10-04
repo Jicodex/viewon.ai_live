@@ -8,27 +8,27 @@
     <link rel="stylesheet" href="assets/css/slick.css" />
     <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
     <link rel="stylesheet" href="assets/css/style.css" />
+    <!-- ===== Responsive Css Link  -->
+    <link rel="stylesheet" href="assets/css/media.css" />
   </head>
   <body>
     <!-- ========== Navbar Start Here ==========  -->
-    <nav class="navbar navbar-expand-lg">
+ <nav class="navbar navbar-expand-lg">
       <div class="container-fluid">
         <a class="navbar-brand" href="#">
-          <!-- ===== Logo Here  -->
           <img src="assets/img/logo.png" alt="viewOn.ai" />
         </a>
+
+        <!-- Toggler Button with PNG -->
         <button
           class="navbar-toggler"
           type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#navbarSupportedContent"
-          aria-controls="navbarSupportedContent"
-          aria-expanded="false"
           aria-label="Toggle navigation"
         >
-          <span class="navbar-toggler-icon"></span>
+          <img src="assets/img/menu.png" alt="menu" class="menu-icon" />
         </button>
-        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+        <div class="navbar-collapse custom-collapse">
           <ul class="navbar-nav m-auto mb-2 mb-lg-0">
             <li class="nav-item">
               <a class="nav-link" href="index.html">Home</a>
@@ -46,9 +46,7 @@
               <a class="nav-link" href="future.html">Levels</a>
             </li>
           </ul>
-          <form class="d-flex ">
-            <a href="#" class="viewon_button grow-left"> Register Here </a>
-          </form>
+          <a href="#" class="viewon_button grow-left">Register Here</a>
         </div>
       </div>
     </nav>
@@ -153,26 +151,26 @@
      </section>
     <!-- ========== course Card Section End Here ==========  -->
     <!-- ========== Footer Section Start Here ==========  -->
-     <footer id="footer_area">
+         <footer id="footer_area">
       <div class="container">
         <div class="row">
-          <div class="col-4">
+          <div class="col-4 col-lg-4">
             <div class="footer_logo text-center">
-              <img class="w-50" src="assets/img/logo.png" alt="logo">
+              <img class="w-50" src="assets/img/logo.png" alt="logo" />
               <div class="d-flex justify-content-center gap-2 mt-2">
                 <a href="#">
-                  <img src="assets/img/footer/x.svg" alt="x">
+                  <img src="assets/img/footer/x.svg" alt="x" />
                 </a>
                 <a href="#">
-                  <img src="assets/img/footer/link.svg" alt="x">
+                  <img src="assets/img/footer/link.svg" alt="x" />
                 </a>
                 <a href="#">
-                  <img src="assets/img/footer/instagram.svg" alt="x">
+                  <img src="assets/img/footer/instagram.svg" alt="x" />
                 </a>
               </div>
             </div>
           </div>
-          <div class="col-2">
+          <div class="col-3 col-lg-2">
             <div class="footer_link">
               <h4>Get More</h4>
               <ul>
@@ -188,20 +186,21 @@
               </ul>
             </div>
           </div>
-          <div class="col-4">
+          <div class="col-5 col-lg-4">
             <div class="footer_link">
               <h4>Email</h4>
               <ul>
                 <li>
-                  <a href="mailto:Stars@viewon.ai, beth@viewon.ai">Stars@viewon.ai, beth@viewon.ai</a>
+                  <a href="mailto:Stars@viewon.ai, beth@viewon.ai"
+                    >Stars@viewon.ai, beth@viewon.ai</a
+                  >
                 </li>
-               
               </ul>
             </div>
           </div>
         </div>
       </div>
-     </footer>
+    </footer>
     <!-- ========== Footer Section End Here ==========  -->
 
     <!-- ========== All JS Link  -->

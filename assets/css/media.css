@@ -2,6 +2,17 @@
 /* ========== 250px to 575.99px  */
 /* ================================== */
 @media (min-width: 250px) and (max-width: 575.99px) {
+    .custom-collapse {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.5s ease, opacity 0.5s ease;
+  opacity: 0;
+}
+
+.custom-collapse.show {
+  max-height: 500px; /* Estimated height of menu */
+  opacity: 1;
+}
   .navbar-brand img {
     height: 40px;
   }
@@ -192,9 +203,10 @@
     margin-top: 8px;
     margin-bottom: 0px;
   }
-  .matters_card2 {
-    padding: 12px 8px 20px 20px;
-  }
+.matters_card2 {
+	padding: 12px 8px 20px 20px;
+	text-align: start;
+}
   .milestones_text h3 {
     font-size: 15px;
     line-height: 20px;
@@ -291,9 +303,9 @@
     width: 20px;
     margin-top: 5px;
   }
-  #contact_area .contact_box {
-    padding: 10px;
-  }
+#contact_area .contact_box {
+	padding: 10px 3px;
+}
   #contact_area .contact_box h3 {
     font-size: 10px;
     line-height: 15px;
@@ -310,10 +322,10 @@
     padding-right: 5px;
     padding-left: 5px;
   }
-  #contact_area {
-    background-color: var(--dark_color);
-    padding-bottom: 88px;
-  }
+#contact_area {
+	background-color: var(--dark_color);
+	padding-bottom: 40px;
+}
   #footer_area .footer_link ul li {
     margin-bottom: 0px;
   }
@@ -329,12 +341,179 @@
   .footer_logo a img {
     width: 20px;
   }
+
+  /* ======= About Us Page  */
+  #hero_section_area {
+	padding-bottom: 0px !important;
+}
+.whats_viewonai_title h3 {
+	font-size: 21px;
+	margin-bottom: 10px;
+}
+.whats_viewonai_title h3 br{
+	display: none;
+}
+#whats_viewonai {
+	padding-top: 45px;
+}
+.whats_viewonai_title p {
+	font-size: 10px;
+	margin-bottom: 20px;
+}
+.about_us_slider_items {
+	margin-right: 30px;
+}
+.contact_title p {
+	font-size: 10px;
+	line-height: 20px;
+}
+.aboutus_card_title {
+	padding-bottom: 40px !important;
+}
+#contact_area .row .col-3 {
+	padding: 3px;
+}
+#contact_area .contact_box {
+	padding: 10px 3px;
+}
+.future_innovatores_title h3 {
+	font-size: 21px;
+	margin-bottom: 33px;
+	text-align: center;
+}
+.future_innovatores_title h3 br{
+	display: none;
+}
+.future_innovatores_title {
+	text-align: center;
+}
+#future_innovators_area .mettars_image .matters_card {
+
+	display: none;
+}
+#future_innovators_area .mettars_image .matters_logo_over {
+	position: absolute;
+	top: -50px;
+	left: 0;
+	display: none;
+}
+#future_innovators_area .mettars_image {
+	margin-top: 40px;
+	margin-bottom: 35px !important;
+}
+#future_innovators_area .container-fluid{
+    text-align: center !important;
+}
+.about_us_future_innovators_area .about_image_down_link{
+    display: none;
+}
+.about_us_future_innovators_area .about_items_down_link{
+    display: unset;
+}
+#future_innovators_area {
+	padding-bottom: 50px;
+}
+
+/* ====== Contact Page  */
+#contact_us_form_area{
+    margin-top: 43px;
+}
+.contact_us_form h3 {
+	font-size: 21px;
+	line-height: 30px;
+    margin-top: 60px;
+}
+.contact_us_form h3 br{
+display: none;
+}
+#contact_us_form_area .innovate_form_box {
+	padding: 0 0px;
+}
+#innovate_form_area {
+	position: relative;
+	padding-bottom: 140px;
+	margin-top: 60px;
+}
+.innovate_title h3 {
+	font-size: 21px;
+	margin-bottom: 40px;
+	margin-top: 0px;
+	padding-top: 40px;
+	line-height: 20px;
+	text-align: center;
+}
+#innovate_form_area {
+	position: relative;
+	padding-bottom: 60px;
+	margin-top: 60px;
+}
+#innovate_form_area .innovate_top_effect {
+	position: absolute;
+	top: 0;
+	left: 50%;
+	transform: translateX(-50%);
+	width: 100%;
+}
+.innovate_input {
+	padding: 10px 10px;
+	font-size: 10px;
+}
+.innovate_title p {
+	font-size: 10px;
+	width: 100%;
+}
+.future_items_card img {
+	width: 83px;
+}
+.future_items_card h3 {
+	font-size: 10px;
+    margin-bottom: 10px;
+}
+.future_items_card h5 {
+	font-size: 12px;
+	margin-top: 0px;
+}
+.future_items_card p {
+	font-size: 10px;
+}
+.future_items_card ul li {
+	font-size: 10px;
+}
+#future_card_area {
+	padding-bottom: 60px;
+}
+#course_card_area .course_box_title h3 {
+	font-size: 21px;
+}
+.course_items_card p {
+	font-size: 14px;
+}
+.course_items_card span {
+	font-size: 16px;
+}
+.course_items_card {
+	margin-bottom: 20px;
+}
+#course_card_area {
+	margin-bottom: 60px;
+}
 }
 
 /* ================================== */
 /* ========== 576px to 767.99px  */
 /* ================================== */
 @media (min-width: 576px) and (max-width: 767.99px) {
+    .custom-collapse {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.5s ease, opacity 0.5s ease;
+  opacity: 0;
+}
+
+.custom-collapse.show {
+  max-height: 500px; /* Estimated height of menu */
+  opacity: 1;
+}
   .nav-item .nav-link {
     margin-right: 30px;
   }
@@ -530,6 +709,17 @@
 /* ========== 768px to 991.99px  */
 /* ================================== */
 @media (min-width: 768px) and (max-width: 991.99px) {
+    .custom-collapse {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.5s ease, opacity 0.5s ease;
+  opacity: 0;
+}
+
+.custom-collapse.show {
+  max-height: 500px; /* Estimated height of menu */
+  opacity: 1;
+}
   .nav-item .nav-link {
     margin-right: 30px;
   }
@@ -637,6 +827,12 @@
   .slick-list img {
     width: 100px;
   }
+    .contact_us_form h3 br{
+display: none;
+}
+#contact_us_form_area .innovate_form_box {
+	padding: 0 0px;
+}
 }
 
 /* ================================== */
@@ -649,6 +845,12 @@
   #matters_area .mettars_image .matters_card {
     padding: 8px 10px;
   }
+  .contact_us_form h3 br{
+display: none;
+}
+#contact_us_form_area .innovate_form_box {
+	padding: 0 0px;
+}
 }
 
 /* ================================== */
