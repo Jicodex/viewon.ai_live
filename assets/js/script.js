@@ -12,7 +12,7 @@ $('.slider_main').slick({
     {
       breakpoint: 992,
       settings: {
-        slidesToShow: 3,   
+        slidesToShow: 4,   
         centerPadding: '40px',
       }
     },
@@ -20,13 +20,13 @@ $('.slider_main').slick({
       breakpoint: 768,
       settings: {
         slidesToShow: 3,   // 768px-এ 3 slide
-        centerPadding: '40px',
+        centerPadding: '60px',
       }
     },
     {
       breakpoint: 576,
       settings: {
-        slidesToShow: 2,   // 576px-এ 2 slide
+        slidesToShow: 3,   // 576px-এ 2 slide
         centerPadding: '20px',
       }
     },

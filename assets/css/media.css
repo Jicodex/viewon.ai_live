@@ -25,11 +25,11 @@
   .custom-collapse a.viewon_button{
     display: none;
   }
-  .nav-item .nav-link {
-    margin-right: 0px;
-    font-size: 12px;
-    padding-left: 20px;
-  }
+.nav-item .nav-link {
+	margin-right: 0px;
+	font-size: 14px;
+	padding-left: 23px;
+}
   .custom-collapse {
     max-height: 0;
     overflow: hidden;
@@ -105,60 +105,83 @@
   .innovate_img {
     margin-top: 30px;
   }
-  #hero_section_area .hero_content h1 {
-    font-size: 21px;
-    text-align: center;
-  }
-  #hero_section_area .hero_content p {
-    font-size: 10px;
-    line-height: 20px;
-    text-align: center;
-    margin-bottom: 20px;
-  }
+#hero_section_area .hero_content h1 {
+	font-size: 32px;
+	text-align: center;
+}
+#hero_section_area .hero_ab h1 {
+	font-size: 22px;
+	text-align: center;
+}
+#hero_section_area .hero_ab h1 br{
+	display: none;
+}
+#hero_section_area .hero_content p {
+	font-size: 14px;
+	line-height: 17px;
+	text-align: center;
+	margin-bottom: 20px;
+	/* font-weight: 400; */
+}
   #school_sponsar {
     padding-top: 50px;
     padding-bottom: 50px;
     background-color: var(--dark_color);
   }
-  .viewon_button {
-    height: unset !important;
-    padding: 9.5px 28px;
-    font-size: 10px;
-    line-height: unset !important;
-    margin: 0 auto;
-  }
+.viewon_button {
+	height: unset !important;
+	padding: 9.5px 28px;
+	font-size: 14px;
+	line-height: unset !important;
+	margin: 0 auto;
+}
   #hero_section_area .hero_content p br {
     display: none;
   }
-  .slick-slide img {
-    width: 50px;
-  }
-  #school_sponsar p {
-    font-size: 10px;
-    margin-top: 8px;
-    margin-left: 0px;
-  }
-  #matters_area .mettar_title h3 {
-    font-size: 21px;
-    line-height: 20px;
-    text-align: center;
-  }
+.slick-slide img {
+	width: 90%;
+}
+.slick-slide img.slide_icon {
+	width: 45px;
+}
+#school_sponsar p {
+	font-size: 14px;
+	margin-top: 8px;
+	margin-left: 0px;
+}
+#school_sponsar p br{
+  display: none;
+}
+#matters_area .mettar_title h3 {
+	font-size: 30px;
+	line-height: 20px;
+	text-align: center;
+}
   #matters_area {
     padding-top: 0px;
   }
-  #matters_area .mettar_title p {
-    font-size: 10px;
-    line-height: 20px;
-    text-align: center;
-    width: 100%;
-  }
-  #matters_area .mettars_image .matters_card h4 {
-    font-size: 7px;
-    line-height: 20px;
-  }
-  #matters_area .mettars_image .matters_card p {
-    font-size: 6px;
-  }
+#matters_area .mettar_title p {
+	font-size: 14px;
+	line-height: 17px;
+	text-align: center;
+	width: 100%;
+	margin-top: 15px;
+}
+#matters_area .mettars_image .matters_img_card {
+	position: unset;
+	bottom: 20px;
+	width: 100%;
+	margin-top: 20px;
+	display: block !important;
+}
+#matters_area .mettars_image .matters_card h4 {
+	font-size: 18px;
+	line-height: 20px;
+}
+#matters_area .mettars_image .matters_card p {
+	padding: 8px 0px 0px 0px;
+	font-size: 14px;
+}
   #matters_area .mettars_image .matters_card {
     padding: 8px 15px;
   }
@@ -174,48 +197,49 @@
   .matters_right_card {
     margin-top: 32px !important;
   }
-  .matters_right_card .matters_card2 h4 {
-    font-size: 15px;
-  }
-  .matters_right_card .matters_card2 p {
-    font-size: 10px;
-    line-height: 20px;
-  }
-  #mission_vision_section h3 {
-    font-size: 15px;
-    margin-bottom: 26px;
-    line-height: 20px;
-    text-align: center;
-  }
-  #mission_vision_section {
-    padding-top: 53px;
-  }
+.matters_right_card .matters_card2 h4 {
+	font-size: 20px;
+}
+.matters_right_card .matters_card2 p {
+	font-size: 14px;
+	line-height: 20px;
+}
+#mission_vision_section h3 {
+	font-size: 20px;
+	margin-bottom: 26px;
+	line-height: 20px;
+	text-align: center;
+}
+#mission_vision_section {
+	padding-top: 40px;
+}
   .mettar_title {
     text-align: center;
   }
-  #mission_vision_section .vision_card p {
-    font-size: 10px;
-    text-align: center;
-    line-height: 20px;
-  }
-  #mission_vision_section .mission_box p {
-    font-size: 9px;
-    margin-top: 8px;
-    margin-bottom: 0px;
-  }
+ #mission_vision_section .vision_card p {
+	font-size: 14px;
+	text-align: center;
+	line-height: 18px;
+  margin-bottom: 20px;
+}
+#mission_vision_section .mission_box p {
+	font-size: 14px;
+	margin-top: 8px;
+	margin-bottom: 0px;
+}
 .matters_card2 {
-	padding: 12px 8px 20px 20px;
+	padding: 12px 8px 20px 12px;
 	text-align: start;
 }
-  .milestones_text h3 {
-    font-size: 15px;
-    line-height: 20px;
-  }
-  .milestones_text p {
-    font-size: 10px;
-    line-height: 20px;
-    margin-bottom: 0px;
-  }
+.milestones_text h3 {
+	font-size: 20px;
+	line-height: 20px;
+}
+.milestones_text p {
+	font-size: 14px;
+	line-height: 14px;
+	margin-bottom: 0px;
+}
   #innovate_area {
     padding: 50px 0px;
   }
@@ -227,69 +251,69 @@
     line-height: 20px;
     text-align: center;
   }
-  .innovate_text p {
-    font-size: 10px;
-    margin-bottom: 5px;
-    line-height: 20px;
-    text-align: center;
-  }
+.innovate_text p {
+	font-size: 14px;
+	margin-bottom: 5px;
+	line-height: 18px;
+	text-align: center;
+}
   .innovate_text a {
     display: none;
   }
-  .future_title h3 {
-    font-size: 21px;
-    padding-top: 25px;
-    line-height: 20px;
-    margin-bottom: 0px;
-  }
+.future_title h3 {
+	font-size: 24px;
+	padding-top: 25px;
+	line-height: 24px;
+	margin-bottom: 0px;
+}
   .future_title h3 br {
     display: none;
   }
   #future_area {
     padding: 10px 0px;
   }
-  .future_text p {
-    font-size: 10px;
-    padding-top: 30px;
-    padding-bottom: 40px;
-    width: 100%;
-    line-height: 20px;
-  }
-  .need_know_title h3 {
-    font-size: 21px;
-    line-height: 20px;
-    margin-bottom: 23px;
-  }
+.future_text p {
+	font-size: 14px;
+	padding-top: 24px;
+	padding-bottom: 40px;
+	width: 100%;
+	line-height: 18px;
+}
+.need_know_title h3 {
+	font-size: 23px;
+	line-height: 25px;
+	margin-bottom: 20px;
+}
   .need_know_title h3 br {
     display: none;
   }
   #need_know_area {
     padding-top: 40px;
   }
-  .need_know_title p {
-    font-size: 10px;
-    line-height: 20px;
-  }
-  .accordion-item:first-of-type .accordion-button {
-    font-size: 10px;
-    padding: 10px;
-  }
-  .accordion-body {
-    font-size: 10px;
-    line-height: 20px;
-  }
-  .accordion-button {
-    font-size: 10px;
-    padding: 10px;
-    margin-bottom: 13px;
-  }
+.need_know_title p {
+	font-size: 14px;
+	line-height: 18px;
+}
+.accordion-item:first-of-type .accordion-button {
+	font-size: 16px;
+	padding: 14px;
+}
+.accordion-body {
+	font-size: 14px;
+	line-height: 18px;
+}
+.accordion-button {
+	font-size: 16px;
+	padding: 14px;
+	margin-bottom: 13px;
+}
   .need_know_faq {
     margin-top: 40px;
   }
-  .contact_title h3 {
-    font-size: 21px;
-    line-height: 25px;
-  }
+.contact_title h3 {
+	font-size: 22px;
+	line-height: 25px;
+}
   .contact_title h3 br {
     display: none;
   }
@@ -299,24 +323,24 @@
   .contact_title {
     padding: 35px 0;
   }
-  #contact_area .contact_box img {
-    width: 20px;
-    margin-top: 5px;
-  }
+#contact_area .contact_box img {
+	width: 30px;
+	margin-top: 7px;
+}
 #contact_area .contact_box {
 	padding: 10px 3px;
 }
-  #contact_area .contact_box h3 {
-    font-size: 10px;
-    line-height: 15px;
-    margin-top: 5px;
-  }
-  #contact_area .contact_box p {
-    font-size: 8px;
-    margin-bottom: 0px;
-  }
+#contact_area .contact_box h3 {
+	font-size: 16px;
+	line-height: 15px;
+	margin-top: 10px;
+}
+#contact_area .contact_box p {
+	font-size: 14px;
+	margin-bottom: 0px;
+}
   #contact_area .contact_box p a {
-    font-size: 8px;
+    font-size: 14px;
   }
   #contact_area .col-4 {
     padding-right: 5px;
@@ -332,15 +356,16 @@
   #footer_area {
     padding-bottom: 50px;
   }
-  #footer_area .footer_link h4 {
-    font-size: 11px;
-  }
-  #footer_area .footer_link ul li a {
-    font-size: 11px;
-  }
-  .footer_logo a img {
-    width: 20px;
-  }
+#footer_area .footer_link h4 {
+	font-size: 16px;
+}
+#footer_area .footer_link ul li a {
+	font-size: 14px;
+}
+.footer_logo a img {
+	width: 30px;
+  margin-bottom: 20px;
+}
 
   /* ======= About Us Page  */
   #hero_section_area {
@@ -364,8 +389,8 @@
 	margin-right: 30px;
 }
 .contact_title p {
-	font-size: 10px;
-	line-height: 20px;
+	font-size: 14px;
+	line-height: 18px;
 }
 .aboutus_card_title {
 	padding-bottom: 40px !important;
@@ -374,12 +399,15 @@
 	padding: 3px;
 }
 #contact_area .contact_box {
-	padding: 10px 3px;
+	padding: 12px 20px;
 }
 .future_innovatores_title h3 {
-	font-size: 21px;
+	font-size: 22px;
 	margin-bottom: 33px;
 	text-align: center;
+}
+.faq_heroo h1 br{
+  display: none;
 }
 .future_innovatores_title h3 br{
 	display: none;
@@ -435,11 +463,11 @@ display: none;
 	margin-top: 60px;
 }
 .innovate_title h3 {
-	font-size: 21px;
-	margin-bottom: 40px;
+	font-size: 28px;
+	margin-bottom: 25px;
 	margin-top: 0px;
-	padding-top: 40px;
-	line-height: 20px;
+	padding-top: 25px;
+	line-height: 30px;
 	text-align: center;
 }
 #innovate_form_area {
@@ -456,28 +484,29 @@ display: none;
 }
 .innovate_input {
 	padding: 10px 10px;
-	font-size: 10px;
+	font-size: 14px;
 }
 .innovate_title p {
-	font-size: 10px;
+	font-size: 14px;
 	width: 100%;
 }
 .future_items_card img {
-	width: 83px;
+	width: 160px;
+  margin-bottom: 10px;
 }
 .future_items_card h3 {
-	font-size: 10px;
-    margin-bottom: 10px;
+	font-size: 16px;
+	margin-bottom: 10px;
 }
 .future_items_card h5 {
-	font-size: 12px;
+	font-size: 14px;
 	margin-top: 0px;
 }
 .future_items_card p {
-	font-size: 10px;
+	font-size: 14px;
 }
 .future_items_card ul li {
-	font-size: 10px;
+	font-size: 14px;
 }
 #future_card_area {
 	padding-bottom: 60px;
@@ -584,6 +613,10 @@ display: none;
     margin-right: auto;
     margin-left: auto;
   }
+  #school_sponsar {
+	padding-top: 25px;
+	padding-bottom: 10px;
+}
   .milestones_card {
     margin: 10px;
     padding: 30px;
@@ -604,9 +637,12 @@ display: none;
     font-size: 16px;
     line-height: 20px;
   }
-  .slick-slide img {
-    width: 80px;
-  }
+.slick-slide img {
+	width: 90%;
+}
+.footer_logo  {
+	margin-bottom: 30px;
+}
   #school_sponsar p {
     font-size: 18px;
     margin-top: 15px;
@@ -715,7 +751,13 @@ display: none;
   transition: max-height 0.5s ease, opacity 0.5s ease;
   opacity: 0;
 }
-
+.slick-slide img {
+	display: block;
+	width: 90%;
+}
+.footer_logo {
+  margin-bottom: 30px;
+}
 .custom-collapse.show {
   max-height: 500px; /* Estimated height of menu */
   opacity: 1;
